@@ -1,26 +1,24 @@
 # Registros de Uso de IA
 
-## 📖 Sobre o Projeto
+##  Sobre o Projeto
 
 Este projeto foi desenvolvido durante as aulas do curso de Desenvolvimento de Sistemas do SENAI, com o objetivo de registrar e acompanhar o uso da Inteligência Artificial em empresas, escolas e outros setores.
 
 O sistema permite cadastrar usuários e registrar informações sobre o uso de IA, como finalidades, tecnologias utilizadas, revisões humanas e níveis de risco.
 
-## 📊 Diagramas
+##  Diagramas
 
 Os diagramas representam a estrutura do banco de dados e o relacionamento entre as tabelas `usuario` e `Uso Ia`.
 
+**Diagrama Lógico:**
+
+![Diagrama Lógico](./imagens/prints/diagrama/mer_der_logico.png)
+
 **Diagrama DER:**
-`imagens/Diagrama/mer_der_uso_ia.png`
 
-![Diagrama DER](./imagens/Diagrama/mer_der_uso_ia.png)
+![Diagrama DER](./imagens/prints/diagrama/mer_der_uso_ia.png)
 
-**Diagrama MER:**
-`imagens/Diagrama/mer_der_logico.png`
-
-![Diagrama MER](./imagens/Diagrama/mer_der_logico.png)
-
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - Node.js
 - Express
@@ -28,7 +26,7 @@ Os diagramas representam a estrutura do banco de dados e o relacionamento entre 
 - CORS
 - Thunder Client / Postman / Insomnia
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projeto
 
 ### 1. Pré-requisitos
 
@@ -40,7 +38,7 @@ Os diagramas representam a estrutura do banco de dados e o relacionamento entre 
 
 Execute o script SQL localizado em:
 
-`db/sript.sql`
+`db/script.sql`
 
 ### 3. Instalar as Dependências
 
@@ -62,38 +60,34 @@ O servidor estará disponível em:
 
 `http://localhost:3000`
 
-## 🧪 Prints dos Testes (Thunder Client)
+## Prints dos Testes (Thunder Client)
 
 **1. Teste da Rota Inicial**
 
-Arquivo: `imagens/Prints/teste_inicial.png`
+Arquivo: `imagens/prints/teste_inicial.png`
 
-![Testar Rotas](./imagens/Prints/teste_inicial.png)
+![Teste da Rota Inicial](./imagens/prints/teste_inicial.png)
 
 **2. Cadastrar Usuário**
 
-Arquivo: `imagens/Prints/cadastrar.png`
+Arquivo: `imagens/prints/cadastrar.png`
 
-![Cadastrar Usuário](./imagens/Prints/cadastrar.png)
+![Cadastrar Usuário](./imagens/prints/cadastrar.png)
 
 **3. Listar Usuários**
 
-Arquivo: `imagens/Prints/listar.png`
+Arquivo: `imagens/prints/listar.png`
 
-![Listar Usuários](./imagens/Prints/listar.png)
+![Listar Usuários](./imagens/prints/listar.png)
 
 **4. Listar Riscos**
 
-Arquivo: `imagens/Prints/riscos.png`
+Arquivo: `imagens/prints/riscos.png`
 
-![Atualizar Usuário](./imagens/Prints/riscos.png)
+![Listar Riscos](./imagens/prints/riscos.png)
 
 **5. Testar Login**
 
-Arquivo: `imagens/Prints/testar_login.png`
+Arquivo: `imagens/prints/testar_login.png`
 
-![Testar Login](./imagens/Prints/testar_login.png)
-
----
-
-Projeto desenvolvido para fins de aprendizado no curso de Desenvolvimento de Sistemas – SENAI.
+![Testar Login](./imagens/prints/testar_login.png)
